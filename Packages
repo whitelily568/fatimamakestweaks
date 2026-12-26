@@ -31,54 +31,20 @@ Author: Fatima
 Icon: https://whitelily568.github.io/fatimamakestweaks/circa.png
 Name: Circa
 
-Package: com.fatima.cleantint
-Version: 2.1.10
+Package: com.fatima.isla
+Version: 4.0.1
 Architecture: iphoneos-arm64
 Maintainer: Fatima
-Installed-Size: 684
+Installed-Size: 5872
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./com.fatima.cleantint_2.1.10_iphoneos-arm64.deb
-Size: 293424
-MD5sum: 8cd5ba004c305db42040f274e949a65c
-SHA1: 79ecd9373a0758c9585062972bb968c7efe56a77
-SHA256: c494b3c8a0962ae32395d558d2df4f543cbf86dbfc52c807a91f8fc907c5480f
+Filename: ./com.fatima.isla_4.0.1_iphoneos-arm64.deb
+Size: 4328942
+MD5sum: 25d8074c935b30b061850add20bd344f
+SHA1: 51e7e0bb9f5155155772dadb9813e6b324daede8
+SHA256: 033bf3a183cceec6da0400f2f59e6737d579263d29b315661ae1b7b2b660a21f
 Section: Tweaks
-Description: iOS 18 style Light, Dark, Auto and Tinted Home Screen icons, drawn with Core Image. Works on iOS 15 to 17 (rootless jailbreaks).
+Description: A smooth Dynamic Island for iPhones that do not have one. Shows notifications, music, calls, timers, recordings, charging, flashlight, headphones, Focus and more, even two things at once. Make it yours with Custom Island: colours, patterns, charms, flowers, your own drawings, pictures and videos, and unlock animations. Faith page for many faiths: prayer times, tasbih, Qibla, Ramadan, Eid, Christmas, Hanukkah, Shabbat, Diwali, Holi, Vaisakhi, Vesak and more. Works on iOS 15 to 17 (rootless jailbreaks).
 Author: Fatima
-Icon: https://whitelily568.github.io/fatimamakestweaks/cleantint.png
-Name: CleanTint
-
-Package: com.fatima.cleantint
-Version: 2.1.11
-Architecture: iphoneos-arm64
-Maintainer: Fatima
-Installed-Size: 684
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./com.fatima.cleantint_2.1.11_iphoneos-arm64.deb
-Size: 293884
-MD5sum: dfc38cc17800e4d79fecaa917f370707
-SHA1: 4bb91e936e602b68f07d76c50f8343a85466f15f
-SHA256: 8368c52ffd376589a446946b571efd79091533112e585e472156f4533cd4eb0e
-Section: Tweaks
-Description: iOS 18 style Light, Dark, Auto and Tinted Home Screen icons, drawn with Core Image. Works on iOS 15 to 17 (rootless jailbreaks).
-Author: Fatima
-Icon: https://whitelily568.github.io/fatimamakestweaks/cleantint.png
-Name: CleanTint
-
-Package: com.fatima.cleantint
-Version: 2.1.12
-Architecture: iphoneos-arm64
-Maintainer: Fatima
-Installed-Size: 716
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./com.fatima.cleantint_2.1.12_iphoneos-arm64.deb
-Size: 299410
-MD5sum: 4c23a11d368a857f78a657c81de51564
-SHA1: 4f9df1a4429467074f5eb2f37255ca2e3e671925
-SHA256: 8d0101a519d26668f788c0cbc9bc6c5d99252c40aabefd93ffa51fc73cf9a5df
-Section: Tweaks
-Description: iOS 18 style Light, Dark, Auto and Tinted Home Screen icons, drawn with Core Image. Works on iOS 15 to 17 (rootless jailbreaks).
-Author: Fatima
-Icon: https://whitelily568.github.io/fatimamakestweaks/cleantint.png
-Name: CleanTint
+Icon: https://whitelily568.github.io/fatimamakestweaks/isla.png
+Name: Isla
 
