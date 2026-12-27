@@ -31,6 +31,40 @@ Author: Fatima
 Icon: https://whitelily568.github.io/fatimamakestweaks/cleantint.png
 Name: CleanTint
 
+Package: com.fatima.dusk
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: Fatima
+Installed-Size: 436
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./com.fatima.dusk_1.1.1_iphoneos-arm64.deb
+Size: 46584
+MD5sum: e975b46c7b84736a9fb88912371b5389
+SHA1: 56909a9d96a7e7b9a3203b73ff98c63bd3efe31a
+SHA256: 5c1d0a6c2694dc3af5a2989fd8655da7b7baac253b6e5d56ed083bbf0ba64ef0
+Section: Tweaks
+Description: An always-on screen for your iPhone! Lock it and your Lock Screen stays on, soft and dim. Keep your wallpaper or use a quiet clock on black. Only when charging if you like, and off at night. Works on iOS 15 to 17 (rootless jailbreaks).
+Author: Fatima
+Icon: https://whitelily568.github.io/fatimamakestweaks/dusk.png
+Name: Dusk
+
+Package: com.fatima.ember
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: Fatima
+Installed-Size: 476
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./com.fatima.ember_1.1.2_iphoneos-arm64.deb
+Size: 58804
+MD5sum: e6cbdbcc9aa1ddefa7fc28490802d3a2
+SHA1: 2db92639883968660ba5f709561d95009736d8f6
+SHA256: fb37797269e24c1c84a1c40b2236d22795c1a5f57c8d7c3ce3f39de449146897
+Section: Tweaks
+Description: A glowing fingerprint on your Lock Screen! Touch the Home button or tap it, the light spreads over the screen and you are in. Choose your shape, colour, size and place. Made for iPhones with a Home button. Works on iOS 15 to 17 (rootless jailbreaks).
+Author: Fatima
+Icon: https://whitelily568.github.io/fatimamakestweaks/ember.png
+Name: Ember
+
 Package: com.fatima.isla
 Version: 4.0.1
 Architecture: iphoneos-arm64
