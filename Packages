@@ -14,22 +14,22 @@ Description: Android-style back gesture with a droplet. Works on iOS 16 only (ro
 Author: Fatima
 Name: BackGesture
 
-Package: com.fatima.circa
-Version: 0.0.5
+Package: com.fatima.cleantint
+Version: 2.1.12
 Architecture: iphoneos-arm64
 Maintainer: Fatima
-Installed-Size: 708
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Filename: ./com.fatima.circa_0.0.5_iphoneos-arm64.deb
-Size: 309812
-MD5sum: 6ad35a331b046878a044200d79b72716
-SHA1: 8da33a028721864ffa66692bd15d0a24cd31ac16
-SHA256: 4cb6a7b35abe53f0bb489672a5df7aaa635c612a285cdf61b711f982f6098fe7
+Installed-Size: 716
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./com.fatima.cleantint_2.1.12_iphoneos-arm64.deb
+Size: 299410
+MD5sum: 4c23a11d368a857f78a657c81de51564
+SHA1: 4f9df1a4429467074f5eb2f37255ca2e3e671925
+SHA256: 8d0101a519d26668f788c0cbc9bc6c5d99252c40aabefd93ffa51fc73cf9a5df
 Section: Tweaks
-Description: Circle to Search for iOS. Double-tap anywhere, draw a circle around something, and search for it. Works on iOS 16 only (rootless jailbreaks).
+Description: iOS 18 style Light, Dark, Auto and Tinted Home Screen icons, drawn with Core Image. Works on iOS 15 to 17 (rootless jailbreaks).
 Author: Fatima
-Icon: https://whitelily568.github.io/fatimamakestweaks/circa.png
-Name: Circa
+Icon: https://whitelily568.github.io/fatimamakestweaks/cleantint.png
+Name: CleanTint
 
 Package: com.fatima.isla
 Version: 4.0.1
@@ -47,4 +47,21 @@ Description: A smooth Dynamic Island for iPhones that do not have one. Shows not
 Author: Fatima
 Icon: https://whitelily568.github.io/fatimamakestweaks/isla.png
 Name: Isla
+
+Package: com.fatima.supernova
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: Fatima
+Installed-Size: 10428
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./com.fatima.supernova_1.2.1_iphoneos-arm64.deb
+Size: 2174170
+MD5sum: ad2309dc511a172a39ff41eadc38a984
+SHA1: de906e0c3a3f106f755e242d3ed55010aa7ef5e7
+SHA256: d1eb08cb530a67326b20299062bb4aef1e6b22a1cd29ad158e4078c72188efff
+Section: Tweaks
+Description: Change the font on your whole iPhone! Pick one of 12 built-in fonts import your own (.ttf or .otf), or write your own font with your finger in My Handwriting. With a live preview, size and thickness, different fonts for different places, and Disable in Apps. Works on iOS 15 to 17 (rootless jailbreaks).
+Author: Fatima
+Icon: https://whitelily568.github.io/fatimamakestweaks/supernova.png
+Name: Supernova
 
