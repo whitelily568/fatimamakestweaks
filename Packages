@@ -66,16 +66,16 @@ Icon: https://whitelily568.github.io/fatimamakestweaks/ember.png
 Name: Ember
 
 Package: com.fatima.isla
-Version: 4.0.1
+Version: 4.0.2
 Architecture: iphoneos-arm64
 Maintainer: Fatima
 Installed-Size: 5872
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./com.fatima.isla_4.0.1_iphoneos-arm64.deb
-Size: 4328942
-MD5sum: 25d8074c935b30b061850add20bd344f
-SHA1: 51e7e0bb9f5155155772dadb9813e6b324daede8
-SHA256: 033bf3a183cceec6da0400f2f59e6737d579263d29b315661ae1b7b2b660a21f
+Filename: ./com.fatima.isla_4.0.2_iphoneos-arm64.deb
+Size: 4330782
+MD5sum: 996081b59d210e17a1656e28090702b2
+SHA1: 90fb9221e93f7d2072539a144b25e0feeffa5f40
+SHA256: f4ac5c649b778751594375cb818dc29bbc5431da3a3eed83300e6e071c591b55
 Section: Tweaks
 Description: A smooth Dynamic Island for iPhones that do not have one. Shows notifications, music, calls, timers, recordings, charging, flashlight, headphones, Focus and more, even two things at once. Make it yours with Custom Island: colours, patterns, charms, flowers, your own drawings, pictures and videos, and unlock animations. Faith page for many faiths: prayer times, tasbih, Qibla, Ramadan, Eid, Christmas, Hanukkah, Shabbat, Diwali, Holi, Vaisakhi, Vesak and more. Works on iOS 15 to 17 (rootless jailbreaks).
 Author: Fatima
